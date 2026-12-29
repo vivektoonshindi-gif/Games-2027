@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#103c34">
+<title>Play Console declarations | Screw Factory</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#30261e;--green:#0c594a;--paper:#fffcf5;--line:#dfd7c7;--muted:#665e53}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header{background:#103c34;color:white;border-bottom:5px solid #efae42}
+.wrap{width:min(1080px,90%);margin:auto}
+header .wrap,nav,footer,.brand{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header .wrap,footer{justify-content:space-between;padding:20px 0}
+.brand{gap:12px;font-weight:850;letter-spacing:-.6px;font-size:22px}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid #dc8f26;outline-offset:4px}
+nav a{color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+nav a[aria-current],nav a:hover{color:#ffdf94;text-decoration:underline}
+main{padding:clamp(28px,5vw,66px) 0}
+.intro{padding:0 0 30px;border-bottom:1px solid var(--line)}
+.kicker,aside strong{font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--green)}
+h1,h2{font-family:Georgia,serif;line-height:1.13;letter-spacing:-.03em}
+h1{font-size:clamp(39px,6vw,68px);margin:10px 0 18px}
+.intro p{max-width:760px;margin:0;font-size:19px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:235px minmax(0,720px);gap:7%;align-items:start;padding-top:36px}
+aside{position:sticky;top:20px;font-size:15px}
+aside a{display:block;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line)}
+aside a:hover{text-decoration:underline}
+h2{font-size:clamp(26px,3vw,33px);margin:0 0 15px}
+section{scroll-margin:24px}
+section+section{border-top:1px solid var(--line);padding-top:32px;margin-top:32px}
+p{margin:12px 0}
+ul,ol{padding-left:22px}
+li+li{margin-top:8px}
+mark{background:#ffedbb;color:#633900;padding:2px 4px;font-size:.9em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+blockquote,.note{margin:18px 0;padding:17px 22px;background:#e8f2e9;border-left:4px solid var(--green)}
+dl{margin:18px 0}dt{font-weight:750;color:var(--green)}dd{margin:3px 0 16px}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+@media(max-width:800px){.layout{display:block;padding-top:24px}aside{position:static;margin-bottom:32px}header .wrap,nav{gap:12px 19px}body{font-size:16px}.intro p{font-size:17px}}
+@media print{nav,aside,footer a{display:none}.layout{display:block}body{font-size:11pt}header{color:black;background:white}h2{break-after:avoid}a{color:inherit}}
+</style></head>
+<body id="top"><header><div class="wrap"><div class="brand"><svg width="43" height="43" viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="24" fill="#bc5924"/><path fill="#96c731" stroke="#f7e881" stroke-width="2" d="M1 54 86 1Q107 1 107 22V54L22 107Q1 107 1 86Z"/><circle cx="54" cy="54" r="32" fill="#f39b24" stroke="#68360a" stroke-width="4"/><circle cx="54" cy="54" r="25" fill="#ffdf7b" stroke="#fff1b3" stroke-width="3"/><path d="M44 44 64 64M44 64 64 44" stroke="#6d3412" stroke-linecap="round" stroke-width="9"/></svg>Screw Factory</div><nav aria-label="Documents"><a href="index.html">Overview</a><a href="declarations.html" aria-current="page">Declarations</a></nav></div></header>
+<main class="wrap"><div class="intro"><div class="kicker">Developer worksheet · Android 0.6.1 (1)</div><h1>Play Console declarations</h1><p>Draft for com.workshop.screw_factory. Review these answers against the final build and complete the declarations in Play Console.</p></div>
+<div class="layout"><aside><strong>On this page</strong><a href="#policies">Developer Program Policies</a><a href="#export">US export laws</a><a href="#signing">Play App Signing terms</a><a href="#ads">Ads declaration</a><a href="#access">App access notes</a><a href="#rating">Content rating questionnaire</a><a href="#audience">Target audience</a></aside><article><section id="policies"><h2>Developer Program Policies</h2><p><strong>Pending owner acknowledgement.</strong> Check the final store listing, artwork rights, privacy policy, SDK disclosures and ad placements against the <a href="https://play.google.com/about/developer-content-policy/">Developer Program Policies</a>.</p><p>Verify that the published <a href="public/privacy-policy.html">Privacy Policy</a> opens from the listing and the app. The current ad privacy button opens consent settings. Add a separate privacy policy link. Reconcile the <a href="public/data-safety.html">Data safety breakdown</a> with the <a href="https://support.google.com/googleplay/android-developer/answer/10787469?hl=en">Play Console form</a> after confirming providers, purposes, retention and optional collection.</p></section>
+<section id="export"><h2>US export laws</h2><p><strong>Pending owner acknowledgement.</strong> Review the app, included software, encryption functionality and intended distribution regions with the responsible person before answering the export declaration. No export classification has been determined.</p><p>Distribution markets — <mark>[COUNTRIES AND REGIONS]</mark></p></section>
+<section id="signing"><h2>Play App Signing terms</h2><p><strong>Pending owner acceptance.</strong> Confirm the app ID and registered upload certificate in Play Console. The release bundle uses a local upload key. Signing a bundle does not record acceptance of the Play App Signing terms.</p><p>Review the <a href="https://support.google.com/googleplay/android-developer/answer/9859152?hl=en">app creation and declaration steps</a> in the developer account.</p></section>
+<section id="ads"><h2>Ads declaration</h2><dl><dt>Contains ads — Yes</dt><dd>AdMob provides banners, native ads, between-level interstitials, rewarded videos and rewarded interstitials. There is no launch ad.</dd><dt>Advertising ID — Yes</dt><dd>The release manifest includes the AD_ID permission. Check advertising, analytics and fraud prevention purposes against the final SDK configuration.</dd><dt>Purchases — Disabled</dt><dd>The billing library is present. The 500 coins and Remove ads buttons are inactive. In-game coins cannot be cashed out.</dd></dl><p>Replace demo ad IDs for live ads. Verify consent messages, regional controls and actual ad behaviour before submitting the <a href="https://support.google.com/googleplay/android-developer/answer/9859455?hl=en">ads declaration</a>.</p></section>
+<section id="access"><h2>App access notes</h2><p><strong>No credentials or paid membership required.</strong> Suggested reviewer instructions follow.</p><blockquote>Screw Factory requires internet access. Tap PLAY, select a brass screw, then tap an empty hole with a green rim. Clear each puzzle to unlock the next. Tap Pause to open How to solve or Choose level. Rewarded videos are optional. The 500 coins and Remove ads buttons are disabled in this build.</blockquote></section>
+<section id="rating"><h2>Content rating questionnaire</h2><p>Rating contact — <mark>[RATING CONTACT EMAIL]</mark></p><dl><dt>What type of app is this?</dt><dd>Game, single-player physics puzzle.</dd><dt>Does gameplay depict violence, fear, sexual content, profanity or substance use?</dt><dd>None observed in the reviewed game.</dd><dt>Are there gambling mechanics or paid random rewards?</dt><dd>No. Players earn in-game coins and can choose rewarded ads.</dd><dt>Can players communicate, upload content, share location publicly or browse the web freely?</dt><dd>No such features were found.</dd></dl><p>Answer the live <a href="https://support.google.com/googleplay/android-developer/answer/9859655?hl=en">IARC questionnaire</a> for the final release. Review the assigned ratings and ensure ads are appropriate for them.</p></section>
+<section id="audience"><h2>Target audience</h2><p>Intended ages — <mark>[TARGET AGE GROUPS]</mark></p><p>Review gameplay, visual appeal, advertising and selected markets before choosing <a href="https://support.google.com/googleplay/android-developer/answer/9867159?hl=en">target age groups</a>. Content ratings and intended audience are separate decisions.</p><p>If children are included, assess <a href="https://support.google.com/googleplay/android-developer/answer/9893335?hl=en">Families requirements</a>, permitted SDKs, ad formats, identifier handling and any necessary age screening. Confirm the actual implementation before publishing.</p></section></article></div></main>
+<footer class="wrap"><span>Screw Factory · Android</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
